@@ -1,0 +1,8 @@
+/vendor/
+composer.lock
+
+# IDE and OS files
+.idea/
+.vscode/
+*.log
+.DS_Store

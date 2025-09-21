@@ -1,0 +1,21 @@
+{
+    "name": "biologreen/sdk",
+    "description": "The official PHP SDK for the BioLogreen Facial Authentication API.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Atuhurra Solomon",
+            "email": "atuhurrasolomon47@gmail.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "guzzlehttp/guzzle": "^7.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "BioLogreen\\Sdk\\": "src/"
+        }
+    }
+}
